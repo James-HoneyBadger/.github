@@ -1,4 +1,6 @@
-# Portfolio — project lifecycle and platforms
+# Personal portfolio — project lifecycle and platforms
+
+This index lists James Temple's public personal projects only. The [LLC portfolio](https://github.com/HoneyBadgerUniverseLLC/.github/blob/main/PORTFOLIO.md) is maintained separately. Hosting and stewardship do not alter existing copyright or license grants.
 
 Project documentation and the current release notes are authoritative. A listed target is not a claim that every device or OS version has been independently qualified, nor is it a support SLA.
 
@@ -25,6 +27,7 @@ Project documentation and the current release notes are authoritative. A listed 
 | [HB Odyssey](https://github.com/James-HoneyBadger/HB_Odyssey) | Experimental | HP 620LX emulator research; bring your own ROM | [SPDX export](https://api.github.com/repos/James-HoneyBadger/HB_Odyssey/dependency-graph/sbom) | [History](https://github.com/James-HoneyBadger/HB_Odyssey/graphs/contributors) |
 | [HB PILOT](https://github.com/James-HoneyBadger/HB_PILOT) | Active | macOS (personal edition) | [SPDX export](https://api.github.com/repos/James-HoneyBadger/HB_PILOT/dependency-graph/sbom) | [History](https://github.com/James-HoneyBadger/HB_PILOT/graphs/contributors) |
 | [TesseraGrid TempleOS](https://github.com/James-HoneyBadger/TesseraGrid_TempleOS) | Historical | TempleOS 5.03 / HolyC | [SPDX export](https://api.github.com/repos/James-HoneyBadger/TesseraGrid_TempleOS/dependency-graph/sbom) | [History](https://github.com/James-HoneyBadger/TesseraGrid_TempleOS/graphs/contributors) |
+| [TesseraGrid/OS2](https://github.com/James-HoneyBadger/TesseraGrid_OS2) | Historical | OS/2 Warp 4.52, native 32-bit Presentation Manager | See project notices | [History](https://github.com/James-HoneyBadger/TesseraGrid_OS2/graphs/contributors) |
 
 GitHub's SPDX inventory reflects its current dependency graph, not an independent audit or a release-specific SBOM. Firmware and manually vendored dependencies may require a project-specific inventory. Contributors are credited through the repository's contribution history and existing notices; third-party licenses and attribution remain authoritative.
 
